@@ -15,9 +15,9 @@
 
 # Info
 
-**🚀 Dart Version: 𒁍 2.7.0-dev.2.1 ➢ 3.14.0**
+**🚀 Dart Version: 𒁍 2.7.0-dev.2.1 ➢ 3.14.2**
 
-**🚀 Flutter Version: 𒁍 v1.12.13+hotfix.5 ➢ 3.50.1**
+**🚀 Flutter Version: 𒁍 v1.12.13+hotfix.5 ➢ 3.50.2**
 
 
 # More Info
@@ -46,6 +46,7 @@ Find Dart Version
 
 | Dart Version | Flutter Versions | Status |
 |-------------|------------------|--------|
+| 3.14.2 | 3.50.2 | [Released](https://github.com/FlutterGenerator/Flutter-SO-Build/releases/tag/v3.14.2) |
 | 3.14.0 | 3.50.0 3.50.1 | [Released](https://github.com/FlutterGenerator/Flutter-SO-Build/releases/tag/v3.14.0) |
 | 3.13.7 | 3.47.8 3.47.9 | [Released](https://github.com/FlutterGenerator/Flutter-SO-Build/releases/tag/v3.13.7) |
 | 3.13.5 | 3.47.6 3.47.7 | [Released](https://github.com/FlutterGenerator/Flutter-SO-Build/releases/tag/v3.13.5) |
